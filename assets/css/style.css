@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    background-color:black;
+}
+a:link,
+a:visited{
+    color:gold;
+    
+}
+.row{
+    display:table;
+    clear:both;
+    width:100%;
+}
+
+.col-3{
+    width:calc(100% * 4/12);
+    padding:0 15px;
+    float:left;
+}
+
+nav{
+    text-align:right;
+}
+ul{
+    display:inline-block;
+    
+}
+
+.col-9{
+    width:calc(100% * 8/12);
+    padding:0 15px;
+    float:left;
+}
+
+.navbar li {
+    display:inline-block;
+    
+}
+
+.navbar li a {
+    display: inline-block;
+    padding : 20px;
+}
